@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LEDO Education Studio</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23d6af00%22 /><circle cx=%2225%22 cy=%2225%22 r=%2215%22 fill=%22%23f0c400%22 fill-opacity=%220.5%22 /><circle cx=%2275%22 cy=%2225%22 r=%2215%22 fill=%22%23f0c400%22 fill-opacity=%220.5%22 /><circle cx=%2225%22 cy=%2275%22 r=%2215%22 fill=%22%23f0c400%22 fill-opacity=%220.5%22 /><circle cx=%2275%22 cy=%2275%22 r=%2215%22 fill=%22%23f0c400%22 fill-opacity=%220.5%22 /></svg>" type="image/svg+xml">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'kiempunt-pink': '#cf89a9', // RGB 207, 137, 169
+              'olc-green': '#afca0b',     // RGB 175, 202, 11
+              'provincial-grey': '#555555', // RGB 85, 85, 85
+              'provincial-orange': '#c86b02', // RGB 200, 107, 2
+              'vco-blue': '#009a9b',      // RGB 0, 154, 155
+              'richtpunt-yellow': '#d6af00',
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      h1, h2, h3, h4, h5, h6, .font-display {
+        font-family: 'Fredoka', sans-serif;
+      }
+      
+      /* LEGO Stud Pattern Background */
+      .bg-lego-pattern {
+        background-color: #ffffff;
+        background-image: radial-gradient(#e5e7eb 2px, transparent 2px);
+        background-size: 24px 24px;
+      }
+
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #d6af00; /* Richtpunt Yellow */
+        border-radius: 5px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #b59300;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.33.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0",
+    "firebase/": "https://esm.sh/firebase@^12.6.0/",
+    "vite": "https://esm.sh/vite@^7.3.0",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
